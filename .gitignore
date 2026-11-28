@@ -1,0 +1,5 @@
+# Heavy local assets & source files (not published to GitHub Pages)
+source/
+PROMPTS_GPT_FLOW.md
+.DS_Store
+Thumbs.db
